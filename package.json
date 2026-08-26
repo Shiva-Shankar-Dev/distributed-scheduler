@@ -1,0 +1,40 @@
+{
+  "name": "codity-queue",
+  "version": "1.0.0",
+  "description": "Production-inspired Distributed Job Scheduling Platform",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "server": "node backend/src/server.js",
+    "worker": "node backend/src/worker/standaloneWorker.js",
+    "seed": "node backend/src/db/seed.js",
+    "dev:backend": "node --watch backend/src/server.js",
+    "dev:worker": "node --watch backend/src/worker/standaloneWorker.js",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev": "node backend/src/devRunner.js",
+    "test": "vitest run --dir backend/tests",
+    "build:frontend": "npm run build --prefix frontend"
+  },
+  "keywords": [
+    "distributed-scheduler",
+    "job-queue",
+    "background-jobs",
+    "worker-pool",
+    "cron-scheduler",
+    "dead-letter-queue"
+  ],
+  "author": "Codity Engineering Candidate",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "better-sqlite3": "^13.0.3",
+    "cors": "^2.8.6",
+    "cron-parser": "^5.10.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "supertest": "^7.2.2",
+    "uuid": "^14.0.2",
+    "vitest": "^4.1.11"
+  }
+}
